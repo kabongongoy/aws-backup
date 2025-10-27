@@ -1,0 +1,4 @@
+# region       = "us-east-1"
+# db_name      = "db-name"
+# db_password  = "database password"
+# my_ip_cidr   = "ip address for the security group to access the database"
